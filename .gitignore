@@ -1,0 +1,21 @@
+# Python research-tool artifacts
+__pycache__/
+*.py[cod]
+
+# Personal puzzle material and credentials must stay private
+inputs/
+.aoc-session
+.env
+.env.*
+!.env.example
+.aoc-cache/
+.aoc-exports/
+
+# JVM build outputs and local IDE settings
+.gradle/
+.gradle-user-home/
+.kotlin/
+build/
+.idea/
+*.iml
+.DS_Store

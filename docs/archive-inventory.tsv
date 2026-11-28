@@ -1,0 +1,263 @@
+year	day	tags	part1_hint
+2015	1	text,sequences	Fold characters into a running floor; no custom parser is needed.
+2015	2	geometry,math	Parse three dimensions and combine face areas using Long arithmetic.
+2015	3	grid,geometry,simulation	Walk coordinate deltas and insert visited positions into a set, including the origin.
+2015	4	hashing,search	Try increasing suffixes with MD5; inspect leading digest bits instead of formatting every hash.
+2015	5	text	Keep the string predicates separate; adjacent windows detect repeated letters.
+2015	6	grid,simulation	Apply rectangular updates in order to a bounded dense grid.
+2015	7	graph,bits,vm	Resolve wire dependencies with a memoized evaluator and mask results to 16 bits.
+2015	8	text	Scan literals with an explicit escape cursor; do not execute input as code.
+2015	9	graph,combinatorics,search	Enumerate small permutations or use subset DP for a Hamiltonian path, not a cycle.
+2015	10	text,sequences,simulation	Scan runs into a new StringBuilder for each generation.
+2015	11	text,search	Increment a base-26 string and validate straights and distinct non-overlapping pairs.
+2015	12	text,tree	For Part 1, signed-number extraction is valid because strings contain no numbers.
+2015	13	graph,combinatorics	Fix one guest to remove rotational duplicates; combine both directed happiness contributions.
+2015	14	simulation,math	Count complete fly/rest cycles plus the remaining flying time.
+2015	15	combinatorics,search,constraints	Enumerate integer ingredient allocations with a fixed total; clamp negative property sums.
+2015	16	text,constraints	Filter candidates against only the properties that were reported; missing is not zero.
+2015	17	combinatorics,counting	Subset-count by index and remaining volume; equal-capacity containers remain distinct.
+2015	18	grid,simulation	Use separate current and next grids for simultaneous eight-neighbor updates.
+2015	19	text,combinatorics	Replace one occurrence at a time and deduplicate resulting strings.
+2015	20	math,search	Use a divisor-sum sieve with a justified upper bound rather than factoring every house.
+2015	21	combinatorics,simulation	Enumerate legal equipment sets; compare turns-to-defeat using minimum damage one.
+2015	22	search,simulation	Use Dijkstra over complete combat state; preserve effect timing and minimize mana spent.
+2015	23	vm,simulation	Model registers and an instruction pointer explicitly; conditional jumps are relative.
+2015	24	combinatorics,search,constraints	Try first-group sizes in order, minimize product within a size, and validate the remaining partition.
+2015	25	math,sequences	Convert diagonal coordinates into an index, then use modular exponentiation.
+2016	1	geometry,simulation	Track heading and position, then take Manhattan distance.
+2016	2	grid,simulation	Move only when the destination exists; retain position between instruction lines.
+2016	3	math,constraints	Sort side lengths and test the two smaller sides against the largest.
+2016	4	text,counting	Count letters and sort by descending frequency then ascending letter.
+2016	5	hashing,search	Scan MD5 suffixes in order and collect qualifying digest characters.
+2016	6	text,counting	Count characters independently in each column.
+2016	7	text	Separate bracketed and unbracketed spans before checking four-character windows.
+2016	8	grid,simulation,transforms	Rotate rows and columns with wraparound using snapshots, not destructive sequential shifts.
+2016	9	text,counting	Parse repeat markers with a cursor and add expanded lengths without constructing the output.
+2016	10	graph,simulation	Queue bots with two chips and route low/high values to typed destinations.
+2016	11	search,constraints	BFS legal elevator states; canonicalize equivalent generator/microchip pair configurations.
+2016	12	vm,simulation	Implement the small instruction set with explicit register-or-literal operands.
+2016	13	grid,search,bits	Generate open cells on demand and BFS nonnegative cardinal neighbors.
+2016	14	hashing,text,search	Cache a rolling hash lookahead; only the first triplet in a candidate matters.
+2016	15	math,constraints	Express disc arrival times as congruences; incremental CRT must account for non-coprime moduli.
+2016	16	bits,sequences,simulation	Generate the required prefix, then repeatedly reduce non-overlapping bit pairs.
+2016	17	grid,search,hashing	BFS states include the path because hashes depend on history; position alone is not visited state.
+2016	18	grid,simulation,bits	Keep only the previous row; the trap rules simplify to left XOR right.
+2016	19	math,simulation	Use the Josephus recurrence/formula, validated against a small circular simulation.
+2016	20	intervals	Sort and merge inclusive blocked ranges; advance a candidate past covering intervals.
+2016	21	text,transforms,simulation	Represent scrambling instructions explicitly and apply indexed string transformations.
+2016	22	combinatorics,constraints	Check ordered distinct node pairs for nonzero source usage fitting destination availability; adjacency is irrelevant here.
+2016	23	vm,simulation	Copy mutable instructions per run and implement toggle rules exactly before optimizing loops.
+2016	24	grid,graph,search,combinatorics	BFS between numbered locations, then solve the small visit-all ordering problem.
+2016	25	vm,search,cycles	Test candidate seeds; proving endless alternation requires a repeated full VM state including expected output phase.
+2017	1	text,sequences	Compare each digit to its successor with circular indexing.
+2017	2	sequences,math	Compute each row's maximum-minus-minimum and sum.
+2017	3	grid,geometry,math	Use spiral ring arithmetic or a direct coordinate walk for Manhattan distance.
+2017	4	text	Compare word count with distinct-word count.
+2017	5	vm,simulation	Mutate a copied jump array while tracking the old offset and execution count.
+2017	6	simulation,cycles	Store immutable bank snapshots with their first-seen redistribution index.
+2017	7	tree,graph	Subtract all child names from all node names to find the root.
+2017	8	vm,simulation	Interpret conditional updates in a default-zero register map.
+2017	9	text,tree	Use depth, garbage mode, and cancellation flags in a single scan.
+2017	10	sequences,transforms	Reverse circular spans in place and update position and skip size.
+2017	11	geometry,math	Use axial or cube hex coordinates with a dedicated hex-distance contract.
+2017	12	graph,search	Traverse the undirected component containing the requested node.
+2017	13	math,simulation	Scanner positions are periodic; check arrival time modulo each scanner period.
+2017	14	grid,bits,hashing	Generate hash rows and count set bits; full knot-hash construction refers to the earlier unlocked specification.
+2017	15	math,bits,simulation	Stream generator values with Long multiplication and compare only the low 16 bits.
+2017	16	sequences,transforms,simulation	Distinguish swapping positions from swapping labels.
+2017	17	sequences,simulation	Use a circular insertion index; ordinary list insertion is sufficient for Part 1's size.
+2017	18	vm,simulation	Track the last played sound and recover it only on a qualifying receive.
+2017	19	grid,text,simulation	Preserve spaces and heading while tracing the route and collecting letters.
+2017	20	geometry,math,simulation	Compare eventual Manhattan-distance polynomials; avoid assuming a fixed simulation duration proves the result.
+2017	21	grid,transforms,simulation	Normalize rotated/flipped rule inputs, split blocks, enhance, and reassemble.
+2017	22	grid,simulation	Use a sparse infected-coordinate set and explicit turn-update-move ordering.
+2017	23	vm,simulation	Interpret instructions and count executed multiplications, not their numeric results.
+2017	24	graph,search,combinatorics	Backtrack by component identity and exposed port; identical-looking components can be distinct.
+2017	25	vm,simulation	Represent only tape positions containing one and apply state transitions.
+2018	1	sequences,math	Sum signed frequency changes.
+2018	2	text,counting	Classify each identifier by whether any letter frequency equals two or three.
+2018	3	grid,geometry,counting	Count coverage of claimed rectangular cells.
+2018	4	text,counting,simulation	Sort timestamped events, reconstruct sleep intervals, and accumulate minute histograms.
+2018	5	text,sequences	Use a stack to cancel adjacent units of matching type and opposite case.
+2018	6	geometry,grid	Assign bounded cells to unique nearest points; boundary-touching regions identify infinite areas.
+2018	7	graph	Use a priority queue in topological sorting to preserve alphabetical tie-breaking.
+2018	8	tree,text	Parse recursively with a shared cursor over the integer stream.
+2018	9	sequences,simulation	Use a deque or indexed next/previous links for circular insertion and removal.
+2018	10	geometry,simulation	Inspect compact point configurations; a bounding-box minimum is a useful heuristic, not a universal message proof.
+2018	11	grid,math	A summed-area table gives constant-time rectangular totals.
+2018	12	grid,simulation	Store planted indices sparsely and evaluate a five-cell neighborhood into a fresh generation.
+2018	13	grid,simulation	Move carts in reading order and detect collisions immediately after each move.
+2018	14	sequences,simulation	Append one or two score digits before advancing both indices in the new list.
+2018	15	grid,search,simulation	BFS movement with exact reading-order tie-breaks; keep turn and incomplete-round accounting explicit.
+2018	16	vm,constraints	Try each instruction behavior on each sample and count matching candidates.
+2018	17	grid,simulation	Distinguish flowing from settled water and revisit supported rows when containment changes.
+2018	18	grid,simulation	Apply eight-neighbor transitions simultaneously and count resulting terrain types.
+2018	19	vm,simulation	Honor instruction-pointer register binding before and after each instruction.
+2018	20	text,graph,search	Parse branches with sets of current endpoints, build doors, then BFS the resulting graph.
+2018	21	vm,search	Inspect the program's halt comparison and verify the candidate with the interpreter.
+2018	22	grid,math	Memoize erosion values in dependency order and sum regional risks; Part 1 is not pathfinding.
+2018	23	geometry	Select the largest radius and count points within its Manhattan sphere.
+2018	24	simulation,constraints	Separate target selection from initiative-ordered attacks; detect no-kill stalemates defensively.
+2018	25	geometry,graph	Union four-dimensional points within the distance threshold and count components.
+2019	1	math,sequences	Map masses through the integer fuel formula and sum.
+2019	2	vm,simulation	Implement minimal Intcode on copied memory with explicit instruction widths.
+2019	3	grid,geometry,simulation	Intersect visited coordinate sets, excluding the central port.
+2019	4	text,constraints	Scan digits for monotonicity and an adjacent repeat.
+2019	5	vm,simulation	Extend Intcode operand modes and IO while separating read and write parameters.
+2019	6	tree,graph,counting	Sum node depths from the root or memoize parent-chain lengths.
+2019	7	vm,combinatorics	Enumerate phase permutations and run independent Intcode instances in series.
+2019	8	grid,counting	Chunk the pixel stream into layers and count digits in the selected layer.
+2019	9	vm,simulation	Use Long values, sparse default-zero memory, and relative-base addressing.
+2019	10	geometry,grid,math	Normalize direction vectors with gcd and count distinct rays per candidate.
+2019	11	vm,grid,simulation	Interpret paint/turn output pairs; track painted cells separately from final color.
+2019	12	geometry,simulation	Apply pairwise gravity to all velocities before updating any positions.
+2019	13	vm,grid	Consume output triples into a tile map, then count final block tiles.
+2019	14	graph,math,counting	Expand chemical demand in whole batches and reuse leftovers; validate dependency assumptions.
+2019	15	vm,grid,search	Explore the unknown maze with reversible droid moves or VM snapshots, then BFS distances.
+2019	16	sequences,math,simulation	Compute each phase from a fresh input snapshot; prefix sums can accelerate repeated constant-sign blocks.
+2019	17	vm,grid,text	Decode ASCII output and test scaffold cells for four scaffold neighbors.
+2019	18	grid,graph,search,bits	Search position-plus-collected-keys state, optionally compressing corridors with door requirements.
+2019	19	vm,grid	Run fresh beam queries for each coordinate in the bounded scan.
+2019	20	grid,graph,search	Parse portal labels carefully and add their one-step transitions to BFS neighbors.
+2019	21	vm,bits,constraints	Compose boolean landing/safety logic and test it through ASCII Intcode IO.
+2019	22	sequences,math,transforms	Apply deck permutations directly; affine modular mappings are a scalable alternative.
+2019	23	vm,graph,simulation	Use a deterministic cooperative scheduler with packet queues and nonblocking input semantics.
+2019	24	grid,bits,simulation,cycles	Encode the small board as a bitmask and detect the first repeated layout.
+2019	25	vm,text,search,combinatorics	Explore interactively, track inventory, and test safe item subsets; content is program-dependent.
+2020	1	sequences,search	Use a complement set while ensuring the two entries have distinct indices.
+2020	2	text,constraints	Parse policy bounds and count the specified character.
+2020	3	grid,geometry	Traverse a slope with horizontal modulo; the input represents a repeating strip.
+2020	4	text,constraints	Split blank-line records and test required key presence.
+2020	5	bits,text	Interpret binary partition characters as bits and compute the maximum seat identifier.
+2020	6	text,counting	Union answer sets within each blank-line group.
+2020	7	graph,search	Reverse containment edges and traverse ancestors of the target color.
+2020	8	vm,simulation,cycles	Track executed instruction indices and stop before repeating one.
+2020	9	sequences,search	Maintain a bounded preamble and test distinct-valued pairs for each candidate.
+2020	10	sequences,counting	Sort adapters, include outlet/device endpoints, and histogram adjacent differences.
+2020	11	grid,simulation	Apply seat updates from a snapshot until a fixed point is reached.
+2020	12	geometry,simulation,transforms	Track heading separately from position and implement quarter-turns.
+2020	13	math	Compute nonnegative waiting times with positive modulo, including exact departures.
+2020	14	bits,vm,simulation	Compile masks into forced-one/forced-zero bits and use sparse Long-addressed memory.
+2020	15	sequences,simulation	Track each number's previous turn rather than searching the spoken history.
+2020	16	intervals,text,constraints	Sum values that belong to none of the declared inclusive ranges.
+2020	17	grid,geometry,simulation,counting	Count neighboring active cells in a sparse map and form the next active set.
+2020	18	text,tree	Use a recursive cursor or precedence-configurable expression parser; do not use host-language eval.
+2020	19	text,tree,constraints	Match grammar rules to sets of ending positions and require full-string consumption.
+2020	20	grid,transforms,search,constraints	Match oriented tile borders; verify assumptions before using unmatched-border corner shortcuts.
+2020	21	text,constraints	Intersect ingredient candidates across foods mentioning each allergen, then count excluded ingredients.
+2020	22	sequences,simulation	Use two queues; append winner's card before loser's and score from the bottom.
+2020	23	sequences,simulation	Use indexed successor links for circular removal and reinsertion.
+2020	24	geometry,grid,simulation	Tokenize hex directions and toggle membership in a black-tile set.
+2020	25	math,search	Find a modular loop size, then exponentiate the other public key; discrete-log methods are optional.
+2021	1	sequences	Use adjacent pairs to count increases.
+2021	2	geometry,simulation	Fold commands into horizontal position and depth.
+2021	3	bits,counting	Count bits by column and mask complements to the report width.
+2021	4	grid,simulation	Track marked cells and row/column completion per board.
+2021	5	geometry,grid,counting	Enumerate inclusive axis-aligned segment points and count coverage.
+2021	6	counting,simulation	Use one population count per timer value instead of one object per fish.
+2021	7	math,geometry	An integer median minimizes the sum of absolute distances.
+2021	8	text,bits	Count output patterns with segment counts unique to particular digits.
+2021	9	grid	Compare each digit against bounded cardinal neighbors.
+2021	10	text,sequences	Use a bracket stack and stop at the first mismatched closer.
+2021	11	grid,simulation	Queue flashes, permit one flash per cell per step, then reset flashed cells.
+2021	12	graph,search,counting,bits	Count routes over node-plus-small-cave-visit state; unrestricted large-cave cycles need explicit handling.
+2021	13	geometry,grid,transforms	Reflect points beyond the fold line and deduplicate the resulting coordinates.
+2021	14	text,counting,simulation	Count adjacent pairs and preserve endpoint accounting instead of building growing strings.
+2021	15	grid,search	Use Dijkstra with entering-cell risk as edge cost.
+2021	16	bits,text,tree	Decode with a bit cursor and recursive packet boundaries/counts.
+2021	17	geometry,math,search,simulation	Enumerate justified initial-velocity bounds or derive them algebraically; validate target assumptions.
+2021	18	tree,text,simulation	Represent nested pairs as a tree or flat value-depth list and apply reductions in the required order.
+2021	19	geometry,transforms,counting	Try 24 proper rotations and count translation offsets for sufficient overlap.
+2021	20	grid,bits,simulation	Track the infinite background separately from finite differing cells.
+2021	21	simulation,math	Simulate deterministic rolls and circular movement until the score threshold.
+2021	22	geometry,intervals,grid,simulation	Clip every cuboid to the initialization region before applying updates.
+2021	23	search,constraints	Dijkstra over immutable arrangements with legal moves and type-dependent costs.
+2021	24	vm,search,constraints	Analyze input blocks, derive only verified constraints, and validate the model number in the interpreter.
+2021	25	grid,simulation	Use separate simultaneous east and south movement phases with toroidal wrapping.
+2022	1	sequences,counting	Sum blank-line groups and select the maximum.
+2022	2	math,simulation	Encode the cyclic win relation and score each round.
+2022	3	text	Intersect the two compartment sets and map the shared item to priority.
+2022	4	intervals	Compare inclusive endpoints for complete containment.
+2022	5	text,sequences,simulation	Preserve diagram columns, parse stacks, and move individual crates.
+2022	6	text,sequences	Scan fixed-size windows for distinct characters; a rolling histogram avoids repeated allocation.
+2022	7	tree,text,counting	Parse directory changes and aggregate file sizes through parent paths.
+2022	8	grid	Sweep row/column maxima from each edge to classify visible trees.
+2022	9	geometry,grid,simulation	Move the head, update the tail using signed deltas, and record tail positions.
+2022	10	vm,simulation	Expose register values by cycle before instruction completion.
+2022	11	simulation,sequences,math	Use ordered item queues and exact per-turn routing; preserve Part 1's division operation.
+2022	12	grid,search	BFS with directed elevation constraints; reverse search is useful for shared destinations.
+2022	13	text,tree	Parse nested lists into a typed representation and implement recursive comparison.
+2022	14	grid,geometry,simulation	Use occupied coordinates and explicit downward/diagonal fall priority.
+2022	15	geometry,intervals	Project each Manhattan exclusion region onto the requested row, merge coverage, and exclude known beacons.
+2022	16	graph,search,bits,counting	Precompute useful-valve distances and memoize position, time remaining, and opened mask.
+2022	17	grid,simulation	Simulate jet and rock phases with occupied cells or bit rows; Part 1 does not require cycle skipping.
+2022	18	geometry,grid	Count missing face-neighbors of each occupied cube.
+2022	19	search,constraints,counting	Memoize resource/robot/time states and use proven optimistic bounds for pruning.
+2022	20	sequences,simulation	Keep stable identities for duplicate values and move elements modulo the reduced list length.
+2022	21	tree,graph,math	Evaluate named expression dependencies with memoization.
+2022	22	grid,text,simulation	Represent void cells explicitly and wrap to the opposite occupied boundary in the current row/column.
+2022	23	grid,simulation,counting	Separate movement proposals from conflict resolution and rotate directional priority.
+2022	24	grid,search,math	BFS position-plus-time-modulo-blizzard-period states, including the wait move.
+2022	25	math,text	Parse and emit balanced-base digits using explicit negative-digit carries.
+2023	1	text	Select each line's first and last digit without assuming a fixed position.
+2023	2	text,constraints	Parse reveal groups and validate each color count against capacity.
+2023	3	text,grid	Parse number spans once and test surrounding cells; avoid counting a number once per digit or symbol.
+2023	4	text,counting,bits	Count set intersections and compute the score only for positive match counts.
+2023	5	intervals,sequences	Use ordered piecewise mappings; unmapped values pass through unchanged.
+2023	6	math,search	Count integer hold times satisfying a strict quadratic inequality; binary search avoids floating-point boundaries.
+2023	7	text,counting	Classify multiplicities, then compare original card order with the specified label ranking.
+2023	8	graph,simulation,cycles	Track node plus instruction phase; a repeated state proves the target is unreachable from that run.
+2023	9	sequences,math	Build finite-difference rows and extrapolate upward from the zero row.
+2023	10	grid,graph,search	Trace the connected pipe loop or BFS its graph to find the greatest shortest distance.
+2023	11	geometry,grid,math	Offset galaxy coordinates by preceding empty rows/columns and sum pairwise Manhattan distances.
+2023	12	text,counting,constraints	Memoize position, group index, and current run length to count compatible arrangements.
+2023	13	grid,transforms	Compare paired rows/columns on either side of each candidate reflection boundary.
+2023	14	grid,simulation	Compact rounded rocks north within obstacle-separated column segments.
+2023	15	hashing,text,math	Fold character codes through the specified small hash recurrence.
+2023	16	grid,search,simulation	Traverse position-plus-direction states and count energized positions separately.
+2023	17	grid,search	Dijkstra states include heading and current straight-run length.
+2023	18	geometry,grid,math	Flood-fill small plans or use shoelace area plus boundary accounting for a verified simple lattice polygon.
+2023	19	text,graph,simulation	Evaluate workflow rules in order and stop at the first match; guard against malformed cycles.
+2023	20	graph,simulation,bits	Use a FIFO pulse queue and initialize conjunction memory from incoming edges.
+2023	21	grid,search	Propagate a fresh reachable frontier per step; global visited suppression would change exact-step semantics.
+2023	22	geometry,graph,simulation	Settle bricks in height order, record support edges, and inspect alternate supports.
+2023	23	grid,graph,search	Backtrack longest simple routes, optionally compressing corridors without losing slope restrictions.
+2023	24	geometry,math	Intersect projected future rays with exact determinant/rational arithmetic; intersections are not same-time collisions.
+2023	25	graph,search	Use a verified minimum-cut algorithm and check that the recovered cut has the requested size.
+2024	1	sequences,math	Sort both columns and sum paired absolute differences.
+2024	2	sequences,constraints	Check sign consistency and allowed magnitudes of adjacent differences.
+2024	3	text	Use a narrowly specified regex to extract only syntactically valid multiplication instructions.
+2024	4	grid,text	Check the target word from each starting cell in all eight directions with bounds checks.
+2024	5	graph,constraints	Build an index per update and check only ordering rules whose endpoints both occur.
+2024	6	grid,simulation,cycles	Track position and heading for loop detection while counting distinct visited positions separately.
+2024	7	search,math,constraints	Explore left-to-right operator choices; pruning requires care with zeros and arithmetic overflow.
+2024	8	geometry,grid,combinatorics	Group antennas by label, extend each pair's displacement, and deduplicate bounded antinodes.
+2024	9	sequences,simulation	Expand small disks or use two pointers across runs; accumulate checksums with Long arithmetic.
+2024	10	grid,graph,search,counting	For each trailhead, collect distinct reachable peaks along increasing-height edges; do not count routes instead.
+2024	11	counting,simulation,math	Use frequency propagation or memoized descendant counts; preserve duplicate stones' multiplicities.
+2024	12	grid,graph,search,geometry	Flood-fill equal-plant regions and count exposed cardinal edges for perimeter.
+2024	13	geometry,math,search,constraints	Enumerate bounded press counts or solve exact integer equations; handle singular systems separately.
+2024	14	geometry,simulation,math	Advance positions with positive modulo and exclude center-line robots from quadrants.
+2024	15	grid,simulation	Check the full push chain before mutating any box positions.
+2024	16	grid,search	Dijkstra on position-plus-heading with separate turn and forward transitions.
+2024	17	vm,bits,simulation	Decode literal versus combo operands explicitly and handle jumps without automatic advancement.
+2024	18	grid,search	Block the specified prefix of coordinates, then BFS from entrance to exit.
+2024	19	text,search,constraints	Memoize suffix feasibility or use index DP for reusable towel patterns.
+2024	20	grid,graph,search,geometry	Use ordinary path distances and enumerate bounded cheat endpoints to calculate savings.
+2024	21	grid,search,counting	Memoize keypad transitions by controller depth; equal-length local routes can have different downstream costs.
+2024	22	bits,math,simulation	Stream each buyer's secret recurrence with masks at the prescribed stages.
+2024	23	graph,combinatorics	Intersect adjacency sets and canonicalize triangles before filtering labels.
+2024	24	graph,bits,simulation	Evaluate the acyclic gate dependencies and assemble output bits by numeric wire suffix.
+2024	25	grid,combinatorics,constraints	Compare compatible lock/key column profiles, with boundaries handled consistently.
+2025	1	math,simulation	Fold rotations with positive modulo and count zero-valued endpoints.
+2025	2	text,intervals,math	Test equal digit halves in each interval or generate repeated-half candidates with deduplication.
+2025	3	text,sequences,search	Select the best ordered digit pair with a suffix maximum or a greedy scan.
+2025	4	grid	Count occupied eight-neighbors for each roll within bounds.
+2025	5	intervals	Merge inclusive freshness ranges and test available identifiers for membership.
+2025	6	text,grid,math	Preserve columns while grouping vertical arithmetic problems and use checked large-number arithmetic.
+2025	7	grid,simulation	Propagate beam-frontier sets downward, merging identical positions before counting splits.
+2025	8	geometry,graph,combinatorics	Sort point pairs by squared distance and union their endpoints; processed pairs need not be successful unions.
+2025	9	geometry,combinatorics,math	Compare all corner pairs using tile-inclusive width and height.
+2025	10	text,bits,search,constraints	BFS XOR light configurations or enumerate button subsets; repeated double presses cancel for Part 1.
+2025	11	graph,counting,search	Count routes with memoization/topological DP only after verifying the applicable acyclicity assumptions.
+2025	12	grid,geometry,transforms,search,constraints	Normalize distinct orientations and use packing search with safe bounds; area alone is not sufficient.
