@@ -23,6 +23,14 @@ Alternatively, `sdk env` selects the version in `.sdkmanrc`. Without SDKMAN, set
 
 The synthetic demo produces `24` (sum) and `134` (sum of squares). It is independently authored and is not an Advent of Code puzzle.
 
+Run tests for a particular solution using its test class:
+
+```sh
+./gradlew test --tests 'aoc.solutions.y2015.Day01Test'
+```
+
+`--tests` filters tests; `--year` and `--day` are application arguments for `run`, not the `test` task. On Windows, use `.\gradlew.bat` instead of `./gradlew`.
+
 Dependencies/plugins and the Gradle distribution resolve through Target's internal Artifactory mirrors. The wrapper distribution has a pinned SHA-256 checksum. Access to those mirrors is required for the initial download; no credentials are embedded in project files.
 
 ## Your first exercise

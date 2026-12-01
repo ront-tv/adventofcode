@@ -73,14 +73,71 @@ class MutableGrid<T> internal constructor(
     val height: Int,
     private val cells: MutableList<T>,
 ) {
-    operator fun contains(point: Point2): Boolean = point.x in 0 until width && point.y in 0 until height
+    operator fun contains(point: Point2): Boolean =
+        point.x in 0 until width && point.y in 0 until height
+
     operator fun get(point: Point2): T = get(point.x, point.y)
-    operator fun get(x: Int, y: Int): T = cells[checkedIndex(x, y, width, height)]
-    operator fun set(point: Point2, value: T) { set(point.x, point.y, value) }
-    operator fun set(x: Int, y: Int, value: T) { cells[checkedIndex(x, y, width, height)] = value }
-    fun getOrNull(point: Point2): T? = if (point in this) get(point) else null
-    fun snapshot(): Grid<T> = Grid.of(width, height) { get(it) }
-    fun copy(): MutableGrid<T> = MutableGrid(width, height, cells.toMutableList())
+
+    operator fun get(x: Int, y: Int): T =
+        cells[checkedIndex(x, y, width, height)]
+
+    operator fun set(point: Point2, value: T) {
+        set(point.x, point.y, value)
+    }
+
+    operator fun set(x: Int, y: Int, value: T) {
+        cells[checkedIndex(x, y, width, height)] = value
+    }
+
+    fun getOrNull(point: Point2): T? =
+        if (point in this) get(point) else null
+
+    fun snapshot(): Grid<T> =
+        Grid.of(width, height) { get(it) }
+
+    fun copy(): MutableGrid<T> =
+        MutableGrid(width, height, cells.toMutableList())
+
+    fun count(predicate: (T) -> Boolean): Int =
+        cells.count(predicate)
+
+    fun sumOf(selector: (T) -> Long): Long =
+        cells.sumOf(selector)
+
+    fun updateRegion(
+        from: Point2,
+        to: Point2,
+        transform: (T) -> T
+    ) {
+        require(from in this && to in this) {
+            "Region must be inside the grid."
+        }
+
+        for (y in minOf(from.y, to.y)..maxOf(from.y, to.y)) {
+            for (x in minOf(from.x, to.x)..maxOf(from.x, to.x)) {
+                val index = y * width + x
+                cells[index] = transform(cells[index])
+            }
+        }
+    }
+
+    companion object {
+        fun <T> of(
+            width: Int,
+            height: Int,
+            initializer: (Point2) -> T
+        ): MutableGrid<T> {
+            require(width > 0 && height > 0) {
+                "Grid dimensions must be positive."
+            }
+
+            val size = Math.multiplyExact(width, height)
+
+            return MutableGrid(width, height, MutableList(size) { index ->
+                initializer(Point2(index % width, index / width))
+            })
+        }
+    }
 }
 
 private fun checkedIndex(x: Int, y: Int, width: Int, height: Int): Int {
