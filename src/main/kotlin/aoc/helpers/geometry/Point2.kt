@@ -27,8 +27,19 @@ data class Point2(val x: Int, val y: Int) {
             if (dx != 0 || dy != 0) add(this@Point2 + Point2(dx, dy))
         }
     }
+    
+    fun midpoint(other: Point2): Point2 =
+        Point2(
+            ((x.toLong() + other.x) / 2).toInt(),
+            ((y.toLong() + other.y) / 2).toInt()
+        )
 
     companion object {
         val ORIGIN = Point2(0, 0)
+
+        fun parse(value: String): Point2 {
+            val (x, y) = value.split(",")
+            return Point2(x.toInt(), y.toInt())
+        }
     }
 }
